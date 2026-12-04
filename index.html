@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#170b22">
+<title>My Little Apology | Hasan ♥ Dipa</title>
+<style>
+:root{--pink:#ff8fbd;--rose:#ff5d9e;--cream:#fff2f7;--deep:#170b22}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at top,#482044 0,#1b1029 45%,#100a1a 100%);color:var(--cream);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+button{font:inherit}
+.screen{min-height:100svh;display:grid;place-items:center;padding:24px}
+.panel{width:min(100%,560px);padding:30px 22px;border:1px solid #ffb4d366;border-radius:28px;background:#ffffff0d;box-shadow:0 20px 70px #0007;backdrop-filter:blur(12px);text-align:center}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;color:#ffc0da;font:12px Arial,sans-serif}
+h1,h2{font-weight:normal}
+h1{font-size:clamp(34px,9vw,58px);margin:14px 0;color:#ffd8e8}
+h2{font-size:clamp(28px,7vw,42px);color:#ffd8e8}
+p{line-height:1.8;font-size:17px}
+.heart{font-size:42px;filter:drop-shadow(0 0 15px #ff6eaa);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{transform:scale(1.14)}}
+input{width:100%;padding:16px;border-radius:15px;border:1px solid #ffb4d388;background:#1b1029;color:white;text-align:center;font-size:22px;letter-spacing:8px;outline:none;margin:14px 0}
+.btn{border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(120deg,#ff83b6,#ffc0d9);color:#45132d;font-weight:bold;cursor:pointer;box-shadow:0 8px 25px #ff5d9e44}
+.btn:active{transform:scale(.98)}
+.small{font:12px Arial,sans-serif;color:#e9bfd0}
+#error{min-height:22px;color:#ffb7c9;font:14px Arial,sans-serif}
+#site{display:none}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px;background:#160b22d9;backdrop-filter:blur(12px)}
+nav a{color:#ffd8e8;text-decoration:none;font:13px Arial,sans-serif;padding:9px 12px;border:1px solid #ffb4d344;border-radius:999px}
+section{padding:70px 18px;max-width:900px;margin:auto;text-align:center}
+.card{background:#ffffff0c;border:1px solid #ffb4d344;border-radius:26px;padding:28px 22px;box-shadow:0 15px 45px #0004}
+.letter{white-space:pre-line;text-align:left;max-width:680px;margin:auto}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.gallery figure{margin:0;background:#ffffff0c;padding:10px;border-radius:20px;border:1px solid #ffb4d344}
+.gallery img{width:100%;height:330px;object-fit:cover;border-radius:14px}
+.gallery figcaption{padding:12px 4px;color:#ffd5e6;line-height:1.5}
+#particleWrap{position:relative;width:min(100%,700px);margin:22px auto 0;aspect-ratio:4/5;border-radius:24px;overflow:hidden;border:1px solid #ffb4d355;background:#10091b}
+#particleCanvas{width:100%;height:100%;display:block}
+.finalWords{font-size:clamp(30px,8vw,54px);color:#ffb0d0;text-shadow:0 0 18px #ff5d9e;margin:24px 0 6px}
+footer{padding:35px 16px 60px;text-align:center;color:#e9bfd0}
+#fireworks{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.65}
+main,nav,footer{position:relative;z-index:1}
+@media(max-width:480px){section{padding:54px 14px}.gallery img{height:300px}.panel{padding:26px 18px}}
+</style>
+</head>
+<body>
+<canvas id="fireworks"></canvas>
+<div class="screen" id="lock">
+  <div class="panel">
+    <div class="heart">🔐💗</div>
+    <div class="eyebrow">A little surprise from Hasan</div>
+    <h1>Only for my Pakhi</h1>
+    <p>Tomar jonno chotto ekta surprise, Dipa. 🌷</p>
+    <p class="small">Secret code diye tomar surprise-ta unlock koro</p>
+    <input id="pass" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="Secret code">
+    <div id="error"></div>
+    <button class="btn" id="unlock">Unlock my surprise ♥</button>
+    <p class="small">Hasan ♥ Dipa</p>
+  </div>
+</div>
+
+<div id="site">
+<nav>
+  <a href="#sorry">Sorry letter</a><a href="#moments">Our moments</a><a href="#finale">Surprise</a>
+</nav>
+<main>
+<section id="welcome">
+  <div class="eyebrow">A small page, with a big sorry</div>
+  <h1>Hasan <span style="color:#ff8fbd">♥</span> Dipa</h1>
+  <p>Amar priyo Pakhi-r jonno, mon theke banano. 🥺</p>
+  <div class="heart">🌷</div>
+</section>
+
+<section id="sorry">
+  <div class="card">
+    <div class="eyebrow">From my heart</div>
+    <h2>I'm Sorry, Pakhi 🥺</h2>
+    <p class="letter">Shono Pakhi,
+
+Kalke ja hoyeche, tar jonno ami shotti onutopto. Ami kokhonoi chai ni tomar mon kharap hok ba tumi uncomfortable feel koro.
+
+Tumi nijeke kokhono kharap bhebo na. Amar chokhe tomar shomman ektuo komeni. Tomar feelings, tomar comfort ar tomar boundaries amar kache onek important.
+
+Ami chai tumi amar sathe shobshomoy safe ar respected feel koro. Future-e tomar comfort-ke age rakhbo, ar kono kichutei tomake pressure debo na.
+
+Tumi amar kache onek special. Amader shundor muhurto-gulo ami jotno kore mone rakhte chai. Jodi tomar ektu shomoy lage, ami sheta respect korbo.
+
+Bhalobasha roilo,
+Tomar Hasan ❤️</p>
+  </div>
+</section>
+
+<section id="moments">
+  <div class="eyebrow">Little memories, lots of love</div>
+  <h2>Our Beautiful Moments 🌙</h2>
+  <p>Distance thakleo, tomar sathe kotha bola ar chotto chotto hasi-gulo amar kache special.</p>
+  <div class="gallery">
+    <figure><img src="assets/dipa2.jpg" alt="Dipa photo 1"><figcaption>Tomar hashi-ta amar din-ta shundor kore dey. 💗</figcaption></figure>
+    <figure><img src="assets/dipa3.jpg" alt="Dipa photo 2"><figcaption>Amader golpo-te aro onek shundor din ashuk. 🌷</figcaption></figure>
+    <figure><img src="assets/dipa4.jpg" alt="Dipa photo 3"><figcaption>Shundor smriti-gulo jotno kore rekhe dite chai. ✨</figcaption></figure>
+  </div>
+</section>
+
+<section id="finale">
+  <div class="eyebrow">One last little surprise</div>
+  <h2>For you, Pakhi ✨</h2>
+  <p>Tomar chobita alo-bhora chotto chotto particle diye toiri hocche...</p>
+  <div id="particleWrap"><canvas id="particleCanvas"></canvas></div>
+  <div class="finalWords">Sorry Pakhi 🥺</div>
+  <div style="font:22px Arial,sans-serif;color:#ffe0ec">Always I Love You ❤️😭</div>
+  <p>Tomar shomman, tomar mon ar tomar nijer moto thakar odhikar—shobshomoy important.</p>
+</section>
+</main>
+<footer>Made with care by Hasan ♥ for Dipa</footer>
+</div>
+
+<script>
+const lock=document.getElementById('lock'), site=document.getElementById('site'), pass=document.getElementById('pass');
+function unlock(){if(pass.value==='1645'){lock.style.display='none';site.style.display='block';document.body.style.overflowX='hidden';startParticles();window.scrollTo(0,0)}else{document.getElementById('error').textContent='Code-ta abar check koro, Pakhi 💗';pass.value='';}}
+document.getElementById('unlock').addEventListener('click',unlock);
+pass.addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+
+// Lightweight fireworks in the background.
+const fw=document.getElementById('fireworks'), fctx=fw.getContext('2d');let sparks=[];
+function resizeFW(){fw.width=innerWidth*devicePixelRatio;fw.height=innerHeight*devicePixelRatio;fctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}
+addEventListener('resize',resizeFW);resizeFW();
+function burst(){const x=Math.random()*innerWidth,y=Math.random()*innerHeight*.65;for(let i=0;i<32;i++){const a=Math.PI*2*i/32,s=1+Math.random()*2.5;sparks.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:50+Math.random()*25})}}
+function fireworks(){fctx.clearRect(0,0,innerWidth,innerHeight);if(Math.random()<.035)burst();sparks=sparks.filter(p=>p.life-->0);for(const p of sparks){p.x+=p.vx;p.y+=p.vy;p.vy+=.018;fctx.fillStyle=`hsla(${320+Math.random()*50},100%,75%,${p.life/75})`;fctx.beginPath();fctx.arc(p.x,p.y,2,0,Math.PI*2);fctx.fill()}requestAnimationFrame(fireworks)}fireworks();
+
+// Form the first uploaded portrait from small glowing particles.
+let particleStarted=false;
+function startParticles(){
+ if(particleStarted)return;particleStarted=true;
+ const canvas=document.getElementById('particleCanvas'),ctx=canvas.getContext('2d');
+ const img=new Image();img.src='assets/dipa1.jpg';
+ img.onload=()=>{
+   const box=document.getElementById('particleWrap'),w=box.clientWidth,h=box.clientHeight,dpr=Math.min(devicePixelRatio||1,2);
+   canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+   const off=document.createElement('canvas'),ow=180,oh=225;off.width=ow;off.height=oh;
+   const o=off.getContext('2d');o.fillStyle='#10091b';o.fillRect(0,0,ow,oh);
+   const scale=Math.min(ow/img.width,oh/img.height),iw=img.width*scale,ih=img.height*scale;
+   o.drawImage(img,(ow-iw)/2,(oh-ih)/2,iw,ih);
+   const data=o.getImageData(0,0,ow,oh).data,pts=[];
+   for(let y=0;y<oh;y+=2)for(let x=0;x<ow;x+=2){const i=(y*ow+x)*4;if(data[i+3]>100 && (data[i]+data[i+1]+data[i+2])>100){pts.push({x:x/ow*w,y:y/oh*h,c:`rgb(${data[i]},${data[i+1]},${data[i+2]})`,a:Math.random()*Math.PI*2})}}
+   const particles=pts.map(p=>({x:Math.random()*w,y:Math.random()*h,tx:p.x,ty:p.y,c:p.c,a:p.a}));
+   let t=0;
+   function draw(){ctx.clearRect(0,0,w,h);t++;for(const p of particles){p.x+=(p.tx-p.x)*.045;p.y+=(p.ty-p.y)*.045;const twinkle=.65+.35*Math.sin(t*.04+p.a);ctx.globalAlpha=twinkle;ctx.fillStyle=p.c;ctx.shadowColor='#ff9fc8';ctx.shadowBlur=5;ctx.beginPath();ctx.arc(p.x,p.y,1.25,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;ctx.shadowBlur=0;requestAnimationFrame(draw)}
+   draw();
+ };
+}
+</script>
+</body>
+</html>
